@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: #fff;
+  color: #111;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 2px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #111;
+  font-weight: 300;
+}
+
+.hero {
+  background: url('images/hero.jpg') center/cover no-repeat;
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.shop-btn {
+  background-color: #111;
+  color: white;
+  padding: 12px 24px;
+  text-decoration: none;
+  border: none;
+  font-weight: bold;
+  letter-spacing: 1px;
+  transition: background 0.3s;
+}
+
+.shop-btn:hover {
+  background-color: #333;
+}
+
+.about, .featured {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.featured .products {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.product img {
+  width: 200px;
+  height: auto;
+}
+
+footer {
+  background-color: #111;
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+footer form {
+  margin-top: 20px;
+}
+
+footer input {
+  padding: 10px;
+  width: 200px;
+  margin-right: 10px;
+  border: none;
+  border-radius: 4px;
+}
+
+footer button {
+  padding: 10px 20px;
+  background-color: white;
+  color: #111;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
